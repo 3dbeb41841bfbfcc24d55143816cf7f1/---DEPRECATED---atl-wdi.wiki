@@ -1,4 +1,4 @@
-#Cheatsheet
+# Git Cheatsheet
 
 1. $`git branch`
   - lists all available branches
