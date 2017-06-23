@@ -215,7 +215,7 @@ This is a meant to be a typical *Wednesday* when not in a project week. All time
 - Welcome to the day
 - Students will sign into Slack, Zoom, and Cloud9 for the learning objectives and agenda for the day.
 
-*10:00am-1:30pm *
+*10:00am-1:30pm*
 - Morning Review Session
 
 
@@ -253,15 +253,15 @@ Students can schedule a weekly 1:1 with their instructor team leader through Sla
 Note: this timeline is subject to change
 
 
-####UNIT 1: HTML, Javascript, CSS
-#####Week 1 Topics & Skills
+#### UNIT 1: HTML, Javascript, CSS
+##### Week 1 Topics & Skills
 Introduction to WDI
 Git and Github
 Command Line
 HTML
 Introduction to CSS
 Introduction to JavaScript
-#####Week 2 Topics & Skills
+##### Week 2 Topics & Skills
 DOM Manipulation
 Responsive Design
 Events / Callbacks
@@ -278,53 +278,53 @@ jQuery
 OOP
 
 
-####UNIT 2: Back End Framework
-#####Week 5 Topics & Skills
+#### UNIT 2: Back End Framework
+##### Week 5 Topics & Skills
 Node.js
 CRUD
 Routing (Express)
 Views
-#####Week 6 Topics & Skills
+##### Week 6 Topics & Skills
 Authentication
 ** Project 2 **
 MongoDB
 Mongoose
 
-####UNIT 3: Front End Framework
+#### UNIT 3: Front End Framework
 #### Week 7 Topics & Skills
 Project 2 Demonstrations
 AJAX
 Angular Basics
-####Week 8
+#### Week 8
 Topics & Skills
 Services
 MEAN Stack
 ** Project 3 **
 
-####UNIT 4: Ruby on Rails
-#####Week 9
+#### UNIT 4: Ruby on Rails
+##### Week 9
 Project 3 Demos
 Intro to Ruby
 Intro to SQL
-#####Week 10 Topics & Skills
+##### Week 10 Topics & Skills
 Advanced Ruby
 Ruby on Rails
-#####Week 11 Topics & Skills
+##### Week 11 Topics & Skills
 Rails Mini Project
 Rails Backend as a Service
 
-####UNIT 5: FINAL PROJECTS
+#### UNIT 5: FINAL PROJECTS
 ##### Week 12 Topics & Skills
 Final Projects
 Optional Topics
-#####Week 13 Topics & Skills
+##### Week 13 Topics & Skills
 Final Projects
 Optional Topics
 ##### Week 14 Topics & Skills
 Final Project Demos
 
 
-###Outcomes
+### Outcomes
 The goal of Outcomes is to arm you with the tools and skills needed to navigate the job market and land 
 a position as web developer! Each of you will meet with your Career Coach to shape and develop your career search. Outcomes programming will be a blend of live Outcomes Sessions, Small-Groups, and 1:1 sessions, combined with portfolio work in the Outcomes Circuits. During live sessions, you will learn best practices for job seeking, participate in panel discussions, and tour companies. You will use the Outcomes Circuit to complete and  submit your weekly projects.  For questions regarding Outcomes, reach out to your Career Coach Eric Hedgal (coacheric@generalassemb.ly).
 
