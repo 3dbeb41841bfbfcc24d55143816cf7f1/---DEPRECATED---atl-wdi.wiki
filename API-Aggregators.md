@@ -3,6 +3,6 @@
 
 - Mashape (https://www.mashape.com/)
 
-- Public API's (https://www.publicapis.com/)
+- Product Hunt Public API's (https://www.producthunt.com/posts/publicapis)
 
 - NYC Open Data (https://nycopendata.socrata.com/)
